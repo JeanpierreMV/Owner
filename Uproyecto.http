@@ -1,0 +1,6 @@
+@Uproyecto_HostAddress = http://localhost:5181
+
+GET {{Uproyecto_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,8 @@
+# Carpetas de configuración de Visual Studio
+.vs/
+*.user
+*.suo
+
+# Carpetas de compilación (Binaris y Objetos)
+bin/
+obj/
